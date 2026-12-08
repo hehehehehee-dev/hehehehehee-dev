@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="980" viewBox="0 0 560 980" role="img" aria-labelledby="title desc">
+<title id="title">tuquyk — animated ASCII cat scene</title>
+<desc id="desc">A hand-written ASCII cat walks through a terminal scene. Profile text identifies tuquyk and @hehehehehee-dev.</desc>
+<style>
+svg {background:#ffffff} text {font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace;font-variant-ligatures:none;white-space:pre}
+.ink{fill:#24292f} .muted{fill:#57606a} .dim{fill:#d0d7de} .accent{fill:#1a7f37} .warm{fill:#bc4c00}
+.walker{will-change:transform}.frame-one,.frame-two,.frame-three{opacity:1}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="24" y="24" width="512" height="932" rx="18" fill="#f6f8fa" stroke="#d0d7de" stroke-width="2"/>
+<circle cx="48" cy="47" r="5" fill="#bc4c00"/><circle cx="66" cy="47" r="5" fill="#1a7f37"/><circle cx="84" cy="47" r="5" fill="#d0d7de"/>
+<text class="muted" x="32" y="74" font-size="17">~ $ ./cat --mood=curious</text><text class="muted" x="32" y="102" font-size="13">ASCII CAT SCENE / STILL FRAME</text><path d="M48 122H512" stroke="#d0d7de"/>
+<clipPath id="cat-window"><rect x="30" y="140" width="500" height="350" rx="4"/></clipPath>
+<g clip-path="url(#cat-window)"><g transform="translate(74 182)"><text class="ascii ink" font-size="13.2" xml:space="preserve"><tspan x="0" y="0.0">             /\_/\</tspan><tspan x="0" y="15.2">            /  o o  \</tspan><tspan x="0" y="30.4">           (    "    )</tspan><tspan x="0" y="45.6">            \  =  /</tspan><tspan x="0" y="60.8">          .-`-----`-.</tspan><tspan x="0" y="76.0">        _/  /|   |\  \_</tspan><tspan x="0" y="91.2">      _/___/ |   | \___\_</tspan><tspan x="0" y="106.4">     /      /|   |\      \</tspan><tspan x="0" y="121.6">    /______/ |   | \______\</tspan><tspan x="0" y="136.8">       ||   |   |   ||</tspan><tspan x="0" y="152.0">       ||   |___|   ||</tspan><tspan x="0" y="167.2">       ||  /     \  ||</tspan><tspan x="0" y="182.4">       ||_/       \_||</tspan><tspan x="0" y="197.6">      /_______________\</tspan><tspan x="0" y="212.8">       /  /       \  \</tspan><tspan x="0" y="228.0">      /__/         \__\</tspan></text></g></g><text class="dim" x="70" y="440.4" font-size="13.2">._._._._._._._._._._._._._._._._._._._._._._._._._._._.</text>
+<text class="ink" x="42" y="535" font-size="42">tuquyk</text><text class="muted" x="43" y="567" font-size="18">@hehehehehee-dev</text><text class="accent" x="43" y="603" font-size="18">"hehehehehehe"</text><text class="ink" x="43" y="657" font-size="17">builds  web + android</text><text class="ink" x="43" y="686" font-size="17">into    accessibility / space</text><text class="ink" x="43" y="715" font-size="17">tools   js / react / node</text><text class="accent" x="43" y="875" font-size="18">~ $ pspspsps <tspan class="cursor">█</tspan></text>
+</svg>
