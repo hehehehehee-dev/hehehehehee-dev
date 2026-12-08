@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">Hi, I'm tuquyk — a cat at the terminal</title>
+  <desc id="description">A lavender cat hugs a little laptop beside the words curious mind, playful builds, cat energy, on a midnight background.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1000" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#181827"/>
+      <stop offset="1" stop-color="#222034"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="731" y1="165" x2="931" y2="257" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#252439"/>
+      <stop offset="1" stop-color="#1C1C2C"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="998.5" height="298.5" rx="23.25" fill="url(#background)" stroke="#39354E" stroke-width="1.5"/>
+  <path d="M652 35V265" stroke="#C9BAF2" stroke-opacity=".11"/>
+  <circle cx="49" cy="49" r="3" fill="#F2BCA8"/>
+  <text x="63" y="53" fill="#C5B6E8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="2">WELCOME TO MY LITTLE CORNER</text>
+  <text x="46" y="121" fill="#F7F2FF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="56" font-weight="700" letter-spacing="-2.2">hi, i'm tuquyk<tspan fill="#F2BCA8">.</tspan></text>
+  <text x="49" y="156" fill="#C8C1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" letter-spacing=".15">curious mind. playful builds. cat energy.</text>
+  <rect x="48" y="190" width="329" height="43" rx="11" fill="#242235" stroke="#49405E"/>
+  <text x="65" y="217" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15"><tspan fill="#F2BCA8">$ </tspan><tspan fill="#DCD2F0">make something kind</tspan><tspan fill="#BBA5E6">_</tspan></text>
+  <text x="49" y="265" fill="#8F879F" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing=".5">a little curiosity goes a long way.</text>
+
+  <!-- Small sparks, hand-drawn in vector. -->
+  <path d="M724 57V71M717 64H731" stroke="#F2BCA8" stroke-width="2" stroke-linecap="round"/>
+  <path d="M944 102V114M938 108H950" stroke="#C9BAF2" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="911" cy="48" r="2.5" fill="#C9BAF2"/>
+  <circle cx="699" cy="205" r="2" fill="#F2BCA8"/>
+  <g fill="#AC98D1" opacity=".65" transform="translate(689 119) rotate(-17)">
+    <ellipse cx="12" cy="16" rx="7" ry="5.5"/>
+    <ellipse cx="3" cy="7" rx="3" ry="3.8"/>
+    <ellipse cx="10" cy="3" rx="3" ry="3.8"/>
+    <ellipse cx="18" cy="5" rx="3" ry="3.8"/>
+    <ellipse cx="23" cy="12" rx="2.8" ry="3.4"/>
+  </g>
+
+  <!-- Cat and tail sit behind the laptop; paws wrap over it. -->
+  <path d="M905 239C945 242 956 213 947 195C941 183 927 186 930 197C932 204 941 203 941 198" stroke="#BBA7DF" stroke-width="13" stroke-linecap="round"/>
+  <path d="M791 143C762 151 752 176 755 212H908C911 178 895 153 874 143Z" fill="#C7B6EB"/>
+  <path d="M775 95L769 55Q768 48 775 52L802 72Q830 62 858 72L886 52Q894 47 892 56L886 96Q898 113 888 131Q871 151 833 151Q795 152 778 135Q764 119 775 95Z" fill="#D8C9F4" stroke="#E4D9FA" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M779 66L782 89L797 79Z" fill="#EAAEAE"/>
+  <path d="M881 66L863 79L879 89Z" fill="#EAAEAE"/>
+  <path d="M800 109Q806 103 812 109M851 109Q857 103 863 109" stroke="#3B304F" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M828 119Q833 116 838 119L833 124Z" fill="#9E6587"/>
+  <path d="M833 124V127M833 127Q827 135 821 129M833 127Q839 135 845 129" stroke="#6E4D73" stroke-width="2" stroke-linecap="round"/>
+  <ellipse cx="797" cy="122" rx="8" ry="4" fill="#F3BDB5" fill-opacity=".65"/>
+  <ellipse cx="867" cy="122" rx="8" ry="4" fill="#F3BDB5" fill-opacity=".65"/>
+  <path d="M787 117L772 114M787 125L772 127M877 117L892 114M877 125L892 127" stroke="#A38BBF" stroke-width="1.8" stroke-linecap="round"/>
+
+  <rect x="725" y="157" width="211" height="104" rx="12" fill="url(#screen)" stroke="#87759F" stroke-width="2"/>
+  <path d="M727 181H934" stroke="#494059"/>
+  <circle cx="743" cy="169" r="3" fill="#F2BCA8"/>
+  <circle cx="754" cy="169" r="3" fill="#C9BAF2"/>
+  <circle cx="765" cy="169" r="3" fill="#8FAFAD"/>
+  <text x="744" y="205" fill="#D9CAEF" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13">$ hello_world</text>
+  <text x="744" y="229" fill="#F2BCA8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13">$ git purr<tspan fill="#C9BAF2">_</tspan></text>
+  <path d="M711 260H950L942 269Q941 271 935 271H726Q720 271 718 269Z" fill="#A693C4"/>
+  <path d="M804 260H856L851 264H809Z" fill="#665576"/>
+  <path d="M742 154C734 154 731 164 735 171C738 176 750 177 756 171C761 166 759 157 753 155Z" fill="#D8C9F4" stroke="#E4D9FA" stroke-width="1.5"/>
+  <path d="M903 154C896 155 893 164 898 171C903 176 915 175 919 169C923 162 918 154 911 154Z" fill="#D8C9F4" stroke="#E4D9FA" stroke-width="1.5"/>
+  <path d="M741 165V171M747 166V173M906 166V173M912 165V171" stroke="#A48BBD" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
